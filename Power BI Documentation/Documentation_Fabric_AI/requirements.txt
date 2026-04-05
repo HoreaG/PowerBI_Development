@@ -1,0 +1,11 @@
+# Install in your Fabric notebook with:
+#   %pip install -r requirements.txt
+#
+# Already pre-installed in Fabric (no need to install):
+#   sempy, pandas
+
+openai
+tenacity
+jinja2
+markdown2
+graphviz

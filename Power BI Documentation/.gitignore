@@ -1,0 +1,6 @@
+# virtual env
+venv/
+
+# Secrets - NEVER commit
+.env
+
